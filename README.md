@@ -1,6 +1,6 @@
 ## Semi Babafemi
 
-AI platform lead in risk analytics at JPMorgan Chase, and the founder and engineer of Meantime. New York.
+AI platform lead in risk analytics at JPMorgan Chase, in New York. Quant developer and applied AI researcher.
 
 ### Meantime
 
